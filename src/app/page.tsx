@@ -5,7 +5,7 @@ import {
 } from "../components/downtown/data";
 
 const REVALIDATE_SECONDS = 60;
-export const revalidate = REVALIDATE_SECONDS;
+export const revalidate = 60;
 
 type PlaceholderPost = {
   id: number;
